@@ -1,4 +1,3 @@
-![Interview Images](https://drive.google.com/open?id=1bnp-329mW6tQYCYGEWgHM-NUF-E8HFGL)
 
 [Interview Images](https://drive.google.com/open?id=1bnp-329mW6tQYCYGEWgHM-NUF-E8HFGL)
 
