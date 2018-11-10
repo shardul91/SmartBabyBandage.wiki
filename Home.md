@@ -8,4 +8,4 @@ Team Members :
 * Shardul Virkar
 * Riya Patel
 
-![TeamPhoto](https://github.com/shardul91/SmartBabyBandage/blob/master/IMG_4709.JPG)
+![TeamMember](https://github.com/shardul91/SmartBabyBandage/blob/master/TeamMeambers.JPG)
