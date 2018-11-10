@@ -1,1 +1,2 @@
-[Prototype](https://drive.google.com/open?id=1-HTncsi8K-sbuUjPGLUWIydLBknbh2e-)
+Prototype : 
+![Prototype](https://github.com/shardul91/SmartBabyBandage/blob/master/ProtoType.jpg)
