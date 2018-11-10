@@ -1,1 +1,3 @@
-[Persona Template](https://drive.google.com/open?id=1xsTDQUZ0nusyfI8MgrwzYvcvXDqyrTlK)
+Persona : 
+
+![Project Persona](https://github.com/shardul91/SmartBabyBandage/blob/master/Persona.jpg)
